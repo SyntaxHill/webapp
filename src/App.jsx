@@ -11,7 +11,7 @@ function App() {
 		<div className='mainContainer'>
 			<Sidebar title="NoteBook" usrName="Arijit Das"/>
 		<div className="Content">
-			<Arch searchSuggestion="Hello There!"/>
+			<Arch/>
 		</div>
 		</div>
 	);

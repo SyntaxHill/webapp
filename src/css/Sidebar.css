@@ -8,7 +8,6 @@ aside{
     align-items: center;
     justify-content: flex-start;
     padding: 25px 0;
-    flex-shrink: 0;
 }
 
 .title{

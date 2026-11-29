@@ -27,8 +27,7 @@ body{
     justify-content: flex-start;
     }
 
-.Content {
-  flex: 1;       /* takes remaining width next to Sidebar instead of 100% */
-  min-width: 0;  /* prevents flex children from causing horizontal overflow */
-  min-height: 100dvh;
+.Content{
+    min-height: 100vh;
+    min-width: 100%;
 }
