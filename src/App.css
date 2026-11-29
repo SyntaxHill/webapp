@@ -30,6 +30,5 @@ body{
 .Content {
   flex: 1;       /* takes remaining width next to Sidebar instead of 100% */
   min-width: 0;  /* prevents flex children from causing horizontal overflow */
-  min-height: 100vh;
   min-height: 100dvh;
 }

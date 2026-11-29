@@ -1,11 +1,12 @@
 import React from 'react';
 import '../css/Navbar.css';
-import { CupSoda } from 'lucide-react';
+import { CupSoda, Search } from 'lucide-react';
 
 const Arch = (props) => {
     return (
         <nav>
             <div className="searchBar">
+                <Search/>
                 <input
                     type="text"
                     name="search-input"
