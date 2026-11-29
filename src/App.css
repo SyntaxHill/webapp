@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    max-height: 100vh;
+    width: 100vw;
+}
+
+body{
+
+    height: 100%;
+    background-image: linear-gradient(45deg,orange,violet);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+}
+
+.mainContainer{
+    display : flex;
+    height: 100%;
+    min-height: 100vh;
+    min-width: 100vw;
+    align-items: center;
+    justify-content: flex-start;
+    }
+
+.Content{
+    min-height: 100vh;
+    min-width: 100%;
+}
